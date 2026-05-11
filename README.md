@@ -30,19 +30,19 @@ Las librerías utilizadas han sido:
 Para proceder, puedes utilizar el instalador adjunto o hacerlo manualmente. 
 
 ```shell
- # python3 -m venv venv_arp
+ $ python3 -m venv venv_arp
 
- # source venv_arp/bin/activate
+ $ source venv_arp/bin/activate
 
- # pip install -r requirements.txt
+ $ pip install -r requirements.txt
 ```
 
 Y, una vez preparado el entorno, lo ejecutamos como **root**
 
 ```shell
- $ source venv_arp/bin/activate
+ # source venv_arp/bin/activate
 
- $ python3 arp_scan.py
+ # python3 arp_scan.py
 ```
 
 
